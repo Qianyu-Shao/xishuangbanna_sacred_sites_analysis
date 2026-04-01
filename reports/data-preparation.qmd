@@ -1,0 +1,27 @@
+---
+title: "Data Preparation"
+---
+
+This report documents the scripts used to assemble the sacred-sites village dataset.
+
+## Core Files
+
+- [Spatial helper functions](../R/spatial_helpers.R)
+- [Dataset preparation script](../scripts/prepare_data.R)
+
+## Workflow
+
+The preparation step currently:
+
+- reads village, township, sacred-site point, land-cover, topography, climate, and socioeconomic data
+- computes sacred-site counts, density, and diversity
+- computes forest change and baseline forest cover
+- joins all village-level variables into one final spatial dataset
+- derives population density, female ratio, and agricultural land per person
+
+## Run
+
+```r
+source("R/spatial_helpers.R")
+source("scripts/prepare_data.R")
+```

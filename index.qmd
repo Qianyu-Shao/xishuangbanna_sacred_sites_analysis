@@ -1,0 +1,20 @@
+---
+title: "Sacred Sites Analysis"
+---
+
+This Quarto project organizes the current sacred-sites R workflow into a reproducible structure:
+
+- [Reusable spatial helpers](R/spatial_helpers.R)
+- [Data preparation pipeline](scripts/prepare_data.R)
+- [Legacy regression workflow](scripts/regression_legacy.R)
+- [Legacy plotting workflow](scripts/plot_legacy.R)
+- [Net forest change spatial analysis](scripts/analyze_net_forest_change.R)
+- [Density and diversity spatial analysis](scripts/analyze_density_diversity_spatial.R)
+
+## Layout
+
+`R/` contains reusable functions, `scripts/` contains analysis pipelines, and `reports/` contains Quarto pages documenting each stage.
+
+## Notes
+
+Some scripts still rely on external absolute data paths from the current thesis workspace. The project is now structured for Quarto and git, but those paths may still need to be standardized later if you want fully portable rendering on another machine.

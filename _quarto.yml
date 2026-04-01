@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  title: "Sacred Sites Analysis"
+
+website:
+  title: "Sacred Sites Analysis"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: reports/data-preparation.qmd
+        text: Data Preparation
+      - href: reports/net-forest-change.qmd
+        text: Net Forest Change
+      - href: reports/density-diversity.qmd
+        text: Density and Diversity
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+
+execute:
+  freeze: auto
+
+editor: visual

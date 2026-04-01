@@ -1,0 +1,26 @@
+---
+title: "Density and Diversity"
+---
+
+This report points to the density and diversity spatial models.
+
+## Script
+
+- [Density and diversity spatial analysis](../scripts/analyze_density_diversity_spatial.R)
+
+## Model Summary
+
+The script:
+
+- uses `density_sf` and `diversity` as dependent variables
+- uses temperature, precipitation, population, income, and agricultural land as predictors
+- applies `log1p()` transforms for skewed outcomes and predictors
+- checks spatial dependence in OLS residuals
+- compares SEM and SLM separately for each outcome
+- writes coefficient tables and a summary file to `analysis_output/`
+
+## Run
+
+```r
+source("scripts/analyze_density_diversity_spatial.R")
+```

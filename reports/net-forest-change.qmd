@@ -1,0 +1,26 @@
+---
+title: "Net Forest Change"
+---
+
+This report points to the net forest change analysis script currently used in the project.
+
+## Script
+
+- [Net forest change spatial analysis](../scripts/analyze_net_forest_change.R)
+
+## Model Summary
+
+The script:
+
+- parses the cleaned sacred-sites dataset
+- models `net_change_rate` as the forest-change outcome
+- handles zero-inflated `density_sf` with a hurdle-style specification
+- checks spatial autocorrelation with Moran's I and LM diagnostics
+- compares spatial lag and spatial error models
+- writes coefficient tables and a text summary to `analysis_output/`
+
+## Run
+
+```r
+source("scripts/analyze_net_forest_change.R")
+```
